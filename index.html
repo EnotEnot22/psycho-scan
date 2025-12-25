@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Полный психоаналитический скан (37 вопросов)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 30px auto;
+            line-height: 1.6;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            color: #333;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #555;
+            margin-top: 40px;
+            background-color: #eee;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        h3 {
+            margin-top: 25px;
+            color: #444;
+        }
+        .section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .question {
+            border-bottom: 1px solid #eee;
+            padding: 15px 0;
+        }
+        .options label {
+            display: block;
+            margin-bottom: 8px;
+            padding: 5px;
+            border-radius: 3px;
+            transition: background 0.2s;
+        }
+        .options label:hover {
+            background-color: #f0f0f0;
+        }
+        .free-input {
+            margin-top: 15px;
+        }
+        .free-input label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #666;
+        }
+        textarea {
+            width: 100%;
+            min-height: 80px;
+            margin-top: 5px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-family: inherit;
+            font-size: 14px;
+            resize: vertical;
+        }
+        button {
+            display: block;
+            margin: 40px auto;
+            padding: 15px 40px;
+            font-size: 18px;
+            background-color: #4a6fa5;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background-color: #3a5a8a;
+        }
+        .note {
+            background-color: #fffde7;
+            padding: 15px;
+            border-left: 4px solid #ffd54f;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🧠 ПОЛНЫЙ ЧЕК-ЛИСТ ПСИХОАНАЛИТИЧЕСКОГО СКАНА ЧЕЛОВЕКА</h1>
+
+    <div class="note">
+        <p><strong>Как пользоваться:</strong></p>
+        <p>1. Не обязательно отвечать на все вопросы<br>
+        2. Фиксируйте детальные комментарии в свободном поле<br>
+        3. Выбирайте несколько вариантов ответа, по-необходимости</p>
+    </div>
+
+    <form id="scanForm">
+
+        <!-- СЕКЦИЯ I: ТЕЛО -->
+        <div class="section">
+            <h2>I. ТЕЛО (база — энергия и стиль выживания)</h2>
+
+            <div class="question">
+                <h3>1. Плотность и форма</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q1" value="сухой"> сухой</label>
+                    <label><input type="checkbox" name="q1" value="плотный"> плотный</label>
+                    <label><input type="checkbox" name="q1" value="рыхлый"> рыхлый</label>
+                    <label><input type="checkbox" name="q1" value="смешанный"> смешанный</label>
+                    <label><input type="checkbox" name="q1" value="мускулистый"> мускулистый</label>
+                    <label><input type="checkbox" name="q1" value="высокий"> высокий</label>
+                    <label><input type="checkbox" name="q1" value="низкий"> низкий</label>
+                    <label><input type="checkbox" name="q1" value="жир на животе"> жир на животе</label>
+                    <label><input type="checkbox" name="q1" value="пропорциональный"> пропорциональный</label>
+                    <label><input type="checkbox" name="q1" value="тяжелая нижняя часть"> тяжелая нижняя часть</label>
+                    <label><input type="checkbox" name="q1" value="широкие плечи / грудная клетка"> широкие плечи / грудная клетка</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q1_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>2. Мышечный тонус</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q2" value="постоянное напряжение"> постоянное напряжение</label>
+                    <label><input type="checkbox" name="q2" value="расслаблен"> расслаблен</label>
+                    <label><input type="checkbox" name="q2" value="напряжение вспышками"> напряжение вспышками</label>
+                    <label><input type="checkbox" name="q2" value="держит осанку"> держит осанку</label>
+                    <label><input type="checkbox" name="q2" value="скованный, как будто боится"> скованный, как будто боится</label>
+                    <label><input type="checkbox" name="q2" value="сутулится"> сутулится</label>
+                    <label><input type="checkbox" name="q2" value="напряженные плечи"> напряженные плечи</label>
+                    <label><input type="checkbox" name="q2" value="напряженная челюсть"> напряженная челюсть</label>
+                    <label><input type="checkbox" name="q2" value="артистичный"> артистичный</label>
+                    <label><input type="checkbox" name="q2" value="чрезмерно уверенный"> чрезмерно уверенный</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q2_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>3. Движения</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q3" value="быстрые"> быстрые</label>
+                    <label><input type="checkbox" name="q3" value="медленные"> медленные</label>
+                    <label><input type="checkbox" name="q3" value="экономные"> экономные</label>
+                    <label><input type="checkbox" name="q3" value="резкие"> резкие</label>
+                    <label><input type="checkbox" name="q3" value="плавные"> плавные</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q3_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>4. Отношение ко времени</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q4" value="не торопится"> не торопится</label>
+                    <label><input type="checkbox" name="q4" value="нервничает при ожидании"> нервничает при ожидании</label>
+                    <label><input type="checkbox" name="q4" value="раздражается от задержек"> раздражается от задержек</label>
+                    <label><input type="checkbox" name="q4" value="использует паузы как власть"> использует паузы как власть</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q4_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+        </div>
+
+        <!-- СЕКЦИЯ II: ЛИЦО -->
+        <div class="section">
+            <h2>II. ЛИЦО (хроническая психическая фиксация)</h2>
+
+            <div class="question">
+                <h3>5. Доминирующая зона (есть ли акцент)</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q5" value="лоб"> лоб</label>
+                    <label><input type="checkbox" name="q5" value="глаза"> глаза</label>
+                    <label><input type="checkbox" name="q5" value="челюсть"> челюсть</label>
+                    <label><input type="checkbox" name="q5" value="губы"> губы</label>
+                    <label><input type="checkbox" name="q5" value="шея"> шея</label>
+                </div>
+                <div class="free-input">
+                    <label>Лицо:</label>
+                    <div class="options">
+                        <label><input type="checkbox" name="q5_face" value="узкое"> узкое</label>
+                        <label><input type="checkbox" name="q5_face" value="широкое"> широкое</label>
+                        <label><input type="checkbox" name="q5_face" value="круглое"> круглое</label>
+                        <label><input type="checkbox" name="q5_face" value="мускульное"> мускульное</label>
+                        <label><input type="checkbox" name="q5_face" value="усредненное"> усредненное</label>
+                        <label><input type="checkbox" name="q5_face" value="крупные черты лица"> крупные черты лица</label>
+                        <label><input type="checkbox" name="q5_face" value="мелкие черты лица"> мелкие черты лица</label>
+                    </div>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q5_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>6. Линии лица</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q6" value="резкие"> резкие</label>
+                    <label><input type="checkbox" name="q6" value="мягкие"> мягкие</label>
+                    <label><input type="checkbox" name="q6" value="вытянутые"> вытянутые</label>
+                    <label><input type="checkbox" name="q6" value="округлые"> округлые</label>
+                    <label><input type="checkbox" name="q6" value="нейтральные"> нейтральные</label>
+                </div>
+                <div class="free-input">
+                    <label>Челюсть:</label>
+                    <div class="options">
+                        <label><input type="checkbox" name="q6_jaw" value="широкая"> широкая</label>
+                        <label><input type="checkbox" name="q6_jaw" value="узкая"> узкая</label>
+                        <label><input type="checkbox" name="q6_jaw" value="маленькая"> маленькая</label>
+                        <label><input type="checkbox" name="q6_jaw" value="большая"> большая</label>
+                        <label><input type="checkbox" name="q6_jaw" value="нейтральная"> нейтральная</label>
+                        <label><input type="checkbox" name="q6_jaw" value="мягкая"> мягкая</label>
+                        <label><input type="checkbox" name="q6_jaw" value="выдвинутая"> выдвинутая</label>
+                        <label><input type="checkbox" name="q6_jaw" value="острая"> острая</label>
+                    </div>
+                </div>
+                <div class="free-input">
+                    <label>Лоб:</label>
+                    <div class="options">
+                        <label><input type="checkbox" name="q6_forehead" value="широкий"> широкий</label>
+                        <label><input type="checkbox" name="q6_forehead" value="узкий"> узкий</label>
+                        <label><input type="checkbox" name="q6_forehead" value="низкий"> низкий</label>
+                        <label><input type="checkbox" name="q6_forehead" value="высокий"> высокий</label>
+                        <label><input type="checkbox" name="q6_forehead" value="нейтральный"> нейтральный</label>
+                    </div>
+                </div>
+                <div class="free-input">
+                    <label>Нос:</label>
+                    <div class="options">
+                        <label><input type="checkbox" name="q6_nose" value="широкий"> широкий</label>
+                        <label><input type="checkbox" name="q6_nose" value="узкий"> узкий</label>
+                        <label><input type="checkbox" name="q6_nose" value="острый"> острый</label>
+                        <label><input type="checkbox" name="q6_nose" value="картошкой"> картошкой</label>
+                        <label><input type="checkbox" name="q6_nose" value="с горбинкой"> с горбинкой</label>
+                        <label><input type="checkbox" name="q6_nose" value="кончик вверх"> кончик вверх</label>
+                        <label><input type="checkbox" name="q6_nose" value="кончик вниз"> кончик вниз</label>
+                        <label><input type="checkbox" name="q6_nose" value="высокая переносица"> высокая переносица</label>
+                        <label><input type="checkbox" name="q6_nose" value="низкая переносица"> низкая переносица</label>
+                        <label><input type="checkbox" name="q6_nose" value="плоская переносица"> плоская переносица</label>
+                    </div>
+                </div>
+                <div class="free-input">
+                    <label>Глаза:</label>
+                    <div class="options">
+                        <label><input type="checkbox" name="q6_eyes" value="широко посажены"> широко посажены</label>
+                        <label><input type="checkbox" name="q6_eyes" value="близко к переносице"> близко к переносице</label>
+                        <label><input type="checkbox" name="q6_eyes" value="большие"> большие</label>
+                        <label><input type="checkbox" name="q6_eyes" value="маленькие"> маленькие</label>
+                        <label><input type="checkbox" name="q6_eyes" value="глубоко посажены"> глубоко посажены</label>
+                    </div>
+                </div>
+                <div class="free-input">
+                    <label>Рот:</label>
+                    <div class="options">
+                        <label><input type="checkbox" name="q6_mouth" value="уголки вниз"> уголки вниз</label>
+                        <label><input type="checkbox" name="q6_mouth" value="нейтрально"> нейтрально</label>
+                        <label><input type="checkbox" name="q6_mouth" value="уголки вверх"> уголки вверх</label>
+                        <label><input type="checkbox" name="q6_mouth" value="пухлые губы"> пухлые губы</label>
+                        <label><input type="checkbox" name="q6_mouth" value="узкие губы"> узкие губы</label>
+                        <label><input type="checkbox" name="q6_mouth" value="широкий рот"> широкий рот</label>
+                        <label><input type="checkbox" name="q6_mouth" value="узкий рот"> узкий рот</label>
+                    </div>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q6_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>7. Симметрия</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q7" value="высокая"> высокая</label>
+                    <label><input type="checkbox" name="q7" value="умеренная"> умеренная</label>
+                    <label><input type="checkbox" name="q7" value="выраженная асимметрия"> выраженная асимметрия</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q7_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>8. Взгляд</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q8" value="фиксирует"> фиксирует</label>
+                    <label><input type="checkbox" name="q8" value="оценивает"> оценивает</label>
+                    <label><input type="checkbox" name="q8" value="избегает"> избегает</label>
+                    <label><input type="checkbox" name="q8" value="скользит"> скользит</label>
+                    <label><input type="checkbox" name="q8" value="тяжёлый"> тяжёлый</label>
+                    <label><input type="checkbox" name="q8" value="тёплый"> тёплый</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q8_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+        </div>
+
+        <!-- СЕКЦИЯ III: ПОВЕДЕНИЕ В КОНТАКТЕ -->
+        <div class="section">
+            <h2>III. ПОВЕДЕНИЕ В КОНТАКТЕ</h2>
+
+            <div class="question">
+                <h3>9. Кто ведёт разговор</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q9" value="он"> он</label>
+                    <label><input type="checkbox" name="q9" value="ты"> ты</label>
+                    <label><input type="checkbox" name="q9" value="по очереди"> по очереди</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q9_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>10. Паузы</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q10" value="комфортны"> комфортны</label>
+                    <label><input type="checkbox" name="q10" value="напряжённы"> напряжённы</label>
+                    <label><input type="checkbox" name="q10" value="использует как давление"> использует как давление</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q10_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>11. Реакция на тишину</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q11" value="спокоен"> спокоен</label>
+                    <label><input type="checkbox" name="q11" value="заполняет"> заполняет</label>
+                    <label><input type="checkbox" name="q11" value="усиливает контроль"> усиливает контроль</label>
+                    <label><input type="checkbox" name="q11" value="уходит"> уходит</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q11_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>12. Дистанция</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q12" value="близко"> близко</label>
+                    <label><input type="checkbox" name="q12" value="нейтрально"> нейтрально</label>
+                    <label><input type="checkbox" name="q12" value="далеко"> далеко</label>
+                </div>
+                <div class="free-input">
+                    <label>Меняется ли при сближении:</label>
+                    <div class="options">
+                        <label><input type="checkbox" name="q12_change" value="да"> да</label>
+                        <label><input type="checkbox" name="q12_change" value="нет"> нет</label>
+                    </div>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q12_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+        </div>
+
+        <!-- СЕКЦИЯ IV: РЕЧЬ И МЫШЛЕНИЕ -->
+        <div class="section">
+            <h2>IV. РЕЧЬ И МЫШЛЕНИЕ</h2>
+
+            <div class="question">
+                <h3>13. Использует ли «Я»</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q13" value="часто"> часто</label>
+                    <label><input type="checkbox" name="q13" value="редко"> редко</label>
+                    <label><input type="checkbox" name="q13" value="почти никогда"> почти никогда</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q13_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>14. Тип речи</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q14" value="конкретная"> конкретная</label>
+                    <label><input type="checkbox" name="q14" value="абстрактная"> абстрактная</label>
+                    <label><input type="checkbox" name="q14" value="образная"> образная</label>
+                    <label><input type="checkbox" name="q14" value="функциональная"> функциональная</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q14_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>15. О чём говорит больше</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q15" value="о людях"> о людях</label>
+                    <label><input type="checkbox" name="q15" value="о процессах"> о процессах</label>
+                    <label><input type="checkbox" name="q15" value="о себе"> о себе</label>
+                    <label><input type="checkbox" name="q15" value="о целях"> о целях</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q15_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>16. Эмоции в речи</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q16" value="отсутствуют"> отсутствуют</label>
+                    <label><input type="checkbox" name="q16" value="дозированы"> дозированы</label>
+                    <label><input type="checkbox" name="q16" value="прорываются"> прорываются</label>
+                    <label><input type="checkbox" name="q16" value="театральны"> театральны</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q16_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>17. Ключевые фразы</h3>
+                <div class="free-input">
+                    <label>Запишите ключевые фразы:</label>
+                    <textarea name="q17" placeholder="Например: 'не знаю', 'это сложно', 'должно быть идеально'..."></textarea>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q17_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+        </div>
+
+        <!-- СЕКЦИЯ V: РЕАКЦИИ -->
+        <div class="section">
+            <h2>V. РЕАКЦИИ (ГДЕ БОЛИТ)</h2>
+
+            <div class="question">
+                <h3>18. Что его раздражает</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q18" value="перебили"> перебили</label>
+                    <label><input type="checkbox" name="q18" value="не поняли"> не поняли</label>
+                    <label><input type="checkbox" name="q18" value="шум"> шум</label>
+                    <label><input type="checkbox" name="q18" value="задержка"> задержка</label>
+                    <label><input type="checkbox" name="q18" value="критика"> критика</label>
+                    <label><input type="checkbox" name="q18" value="неопределённость"> неопределённость</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q18_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>19. Как реагирует на критику</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q19" value="закрывается"> закрывается</label>
+                    <label><input type="checkbox" name="q19" value="агрессия"> агрессия</label>
+                    <label><input type="checkbox" name="q19" value="оправдывается"> оправдывается</label>
+                    <label><input type="checkbox" name="q19" value="обесценивает"> обесценивает</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q19_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>20. В конфликте он:</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q20" value="давит"> давит</label>
+                    <label><input type="checkbox" name="q20" value="молчит"> молчит</label>
+                    <label><input type="checkbox" name="q20" value="уходит"> уходит</label>
+                    <label><input type="checkbox" name="q20" value="манипулирует"> манипулирует</label>
+                    <label><input type="checkbox" name="q20" value="взрывается"> взрывается</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q20_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+        </div>
+
+        <!-- СЕКЦИЯ VI: СПОСОБ ПОЛУЧЕНИЯ ЖЕЛАЕМОГО -->
+        <div class="section">
+            <h2>VI. СПОСОБ ПОЛУЧЕНИЯ ЖЕЛАЕМОГО</h2>
+
+            <div class="question">
+                <h3>21. Основной метод</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q21" value="давление"> давление</label>
+                    <label><input type="checkbox" name="q21" value="логика"> логика</label>
+                    <label><input type="checkbox" name="q21" value="молчание"> молчание</label>
+                    <label><input type="checkbox" name="q21" value="обаяние"> обаяние</label>
+                    <label><input type="checkbox" name="q21" value="забота"> забота</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q21_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>22. Если не получается</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q22" value="усиливает контроль"> усиливает контроль</label>
+                    <label><input type="checkbox" name="q22" value="отступает"> отступает</label>
+                    <label><input type="checkbox" name="q22" value="меняет стратегию"> меняет стратегию</label>
+                    <label><input type="checkbox" name="q22" value="злится"> злится</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q22_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+        </div>
+
+        <!-- СЕКЦИЯ VII: РАДИКАЛ -->
+        <div class="section">
+            <h2>VII. РАДИКАЛ (ведущий)</h2>
+
+            <div class="question">
+                <h3>23. Где он теряет себя</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q23" value="при хаосе"> при хаосе</label>
+                    <label><input type="checkbox" name="q23" value="при унижении"> при унижении</label>
+                    <label><input type="checkbox" name="q23" value="при вторжении"> при вторжении</label>
+                    <label><input type="checkbox" name="q23" value="при игнорировании"> при игнорировании</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q23_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>24. Выберите похожее описание или несколько</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q24" value="Эпилептоид"> Эпилептоид - плотный, напряжённый, собранный, контролирующий, тяжёлый</label>
+                    <label><input type="checkbox" name="q24" value="Параноид"> Параноид - направленный, собранный, холодный, целеустремлённый, напряжённый</label>
+                    <label><input type="checkbox" name="q24" value="Шизоид"> Шизоид - отстранённый, угловатый, асимметричный, закрытый, «не здесь»</label>
+                    <label><input type="checkbox" name="q24" value="Истероид"> Истероид - демонстративный, выразительный, притягивающий, живой, театральный</label>
+                    <label><input type="checkbox" name="q24" value="Нарциссический"> Нарциссический - ухоженный, выверенный, самодовольный, холодный, доминантный</label>
+                    <label><input type="checkbox" name="q24" value="Гипертим"> Гипертим - энергичный, быстрый, шумный, открытый, хаотичный</label>
+                    <label><input type="checkbox" name="q24" value="Депрессивный"> Депрессивный - замедленный, тихий, опущенный, сдержанный, тяжёлый</label>
+                    <label><input type="checkbox" name="q24" value="Тревожно-мнительный"> Тревожно-мнительный - напряжённый, скованный, осторожный, зажатый, наблюдающий</label>
+                    <label><input type="checkbox" name="q24" value="Психастеник"> Психастеник → мыслящий, сомневающийся, аккуратный, застревающий, контролирующий</label>
+                    <label><input type="checkbox" name="q24" value="Конформный"> Конформный → адаптивный, подражающий, сглаженный, зависимый, «как все»</label>
+                    <label><input type="checkbox" name="q24" value="Астеник"> Астеник → утомляемый, хрупкий, чувствительный, слабый, перегруженный</label>
+                    <label><input type="checkbox" name="q24" value="Социопатический"> Социопатический → хищный, холодный, собранный, безэмоциональный, уверенный</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q24_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+        </div>
+
+        <!-- СЕКЦИЯ VIII: ТРАВМА -->
+        <div class="section">
+            <h2>VIII. ТРАВМА (ядро)</h2>
+
+            <div class="question">
+                <h3>25. Что он больше всего защищает</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q25" value="контроль"> контроль</label>
+                    <label><input type="checkbox" name="q25" value="независимость"> независимость</label>
+                    <label><input type="checkbox" name="q25" value="значимость"> значимость</label>
+                    <label><input type="checkbox" name="q25" value="безопасность"> безопасность</label>
+                    <label><input type="checkbox" name="q25" value="юмор"> юмор</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q25_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>26. Его главный страх</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q26" value="потерять власть"> потерять власть</label>
+                    <label><input type="checkbox" name="q26" value="быть поглощённым"> быть поглощённым</label>
+                    <label><input type="checkbox" name="q26" value="быть ненужным"> быть ненужным</label>
+                    <label><input type="checkbox" name="q26" value="быть брошенным"> быть брошенным</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q26_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+        </div>
+
+        <!-- СЕКЦИЯ IX: ОТНОШЕНИЯ И ВЛАСТЬ -->
+        <div class="section">
+            <h2>IX. ОТНОШЕНИЯ И ВЛАСТЬ</h2>
+
+            <div class="question">
+                <h3>27. Роль, которую он ищет</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q27" value="правитель"> правитель</label>
+                    <label><input type="checkbox" name="q27" value="защитник"> защитник</label>
+                    <label><input type="checkbox" name="q27" value="стратег"> стратег</label>
+                    <label><input type="checkbox" name="q27" value="наблюдатель"> наблюдатель</label>
+                    <label><input type="checkbox" name="q27" value="творец"> творец</label>
+                    <label><input type="checkbox" name="q27" value="идол"> идол</label>
+                </div>
+                <div class="free-input">
+                    <label>О чем мечтает:</label>
+                    <div class="options">
+                        <label><input type="checkbox" name="q27_dream" value="деньги"> деньги</label>
+                        <label><input type="checkbox" name="q27_dream" value="власть"> власть</label>
+                        <label><input type="checkbox" name="q27_dream" value="красота"> красота</label>
+                        <label><input type="checkbox" name="q27_dream" value="наука"> наука</label>
+                        <label><input type="checkbox" name="q27_dream" value="творчество"> творчество</label>
+                        <label><input type="checkbox" name="q27_dream" value="покой"> покой</label>
+                    </div>
+                </div>
+                <div class="free-input">
+                    <label>Отношение к мистике:</label>
+                    <div class="options">
+                        <label><input type="checkbox" name="q27_mystic" value="верит в сверхъественное"> верит в сверхъественное</label>
+                        <label><input type="checkbox" name="q27_mystic" value="не верит в сверхъественное"> не верит в сверхъественное</label>
+                    </div>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q27_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>28. От людей ему нужно</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q28" value="послушание"> послушание</label>
+                    <label><input type="checkbox" name="q28" value="восхищение"> восхищение</label>
+                    <label><input type="checkbox" name="q28" value="автономия"> автономия</label>
+                    <label><input type="checkbox" name="q28" value="лояльность"> лояльность</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q28_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>29. Как он теряет интерес</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q29" value="при хаосе"> при хаосе</label>
+                    <label><input type="checkbox" name="q29" value="при давлении"> при давлении</label>
+                    <label><input type="checkbox" name="q29" value="при слабости"> при слабости</label>
+                    <label><input type="checkbox" name="q29" value="при претензиях"> при претензиях</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q29_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+        </div>
+
+        <!-- СЕКЦИЯ X: МОРЩИНЫ И ДОПОЛНИТЕЛЬНО -->
+        <div class="section">
+            <h2>X. МОРЩИНЫ И ДОПОЛНИТЕЛЬНО</h2>
+
+            <div class="question">
+                <h3>30. Какие жесты?</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q30" value="крупные размашистые"> Крупные размашистые</label>
+                    <label><input type="checkbox" name="q30" value="занимает мало места"> Занимает мало места</label>
+                    <label><input type="checkbox" name="q30" value="скованные"> Скованные</label>
+                    <label><input type="checkbox" name="q30" value="только кисти, в пределах тела"> Только кисти, в пределах тела</label>
+                    <label><input type="checkbox" name="q30" value="резкие, неуместные"> Резкие, неуместные</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q30_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>31. Лоб</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q31" value="чистый"> чистый</label>
+                    <label><input type="checkbox" name="q31" value="горизонтальные морщины"> горизонтальные морщины</label>
+                    <label><input type="checkbox" name="q31" value="вертикальные морщины"> вертикальные морщины</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q31_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>32. Межбровье</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q32" value="чистое"> чистое</label>
+                    <label><input type="checkbox" name="q32" value="одна вертикальная"> одна вертикальная</label>
+                    <label><input type="checkbox" name="q32" value="две и более"> две и более</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q32_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>33. Глаза</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q33" value="гусиные лапки мягкие"> гусиные лапки мягкие</label>
+                    <label><input type="checkbox" name="q33" value="гусиные лапки жёсткие"> гусиные лапки жёсткие</label>
+                    <label><input type="checkbox" name="q33" value="лицо улыбается без глаз"> лицо улыбается без глаз</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q33_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>34. Носогубные</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q34" value="чисто"> чисто</label>
+                    <label><input type="checkbox" name="q34" value="глубокие морщины"> глубокие морщины</label>
+                    <label><input type="checkbox" name="q34" value="морщины от уголков до подбородка"> морщины от уголков до подбородка</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q34_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>35. Асимметрия (морщины с одной стороны)</h3>
+                <div class="options">
+                    <label><input type="checkbox" name="q35" value="нет"> нет</label>
+                    <label><input type="checkbox" name="q35" value="левая активнее"> левая активнее</label>
+                    <label><input type="checkbox" name="q35" value="правая активнее"> правая активнее</label>
+                </div>
+                <div class="free-input">
+                    <label>Комментарий:</label>
+                    <textarea name="q35_comment" placeholder="Дополнительные наблюдения..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>36. Дайте дополнительные комментарии, которые считаете важными</h3>
+                <div class="free-input">
+                    <textarea name="q36" placeholder="Любые дополнительные наблюдения, которые не вошли в предыдущие вопросы..."></textarea>
+                </div>
+            </div>
+
+            <div class="question">
+                <h3>37. Расскажите как человек себя ведет в ситуации, которая вам запомнилась</h3>
+                <div class="free-input">
+                    <textarea name="q37" placeholder="Опишите конкретную ситуацию, реакцию, поведение..."></textarea>
+                </div>
+            </div>
+        </div>
+
+    </form>
+
+    <button onclick="saveResults()">💾 Скачать ответы</button>
+
+    <script>
+        function saveResults() {
+            const questions = {
+                "q1": "1. Плотность и форма",
+                "q2": "2. Мышечный тонус",
+                "q3": "3. Движения",
+                "q4": "4. Отношение ко времени",
+                "q5": "5. Доминирующая зона (есть ли акцент)",
+                "q5_face": "   - Лицо",
+                "q6": "6. Линии лица",
+                "q6_jaw": "   - Челюсть",
+                "q6_forehead": "   - Лоб",
+                "q6_nose": "   - Нос",
+                "q6_eyes": "   - Глаза",
+                "q6_mouth": "   - Рот",
+                "q7": "7. Симметрия",
+                "q8": "8. Взгляд",
+                "q9": "9. Кто ведёт разговор",
+                "q10": "10. Паузы",
+                "q11": "11. Реакция на тишину",
+                "q12": "12. Дистанция",
+                "q12_change": "   - Меняется ли при сближении",
+                "q13": "13. Использует ли «Я»",
+                "q14": "14. Тип речи",
+                "q15": "15. О чём говорит больше",
+                "q16": "16. Эмоции в речи",
+                "q17": "17. Ключевые фразы",
+                "q18": "18. Что его раздражает",
+                "q19": "19. Как реагирует на критику",
+                "q20": "20. В конфликте он:",
+                "q21": "21. Основной метод",
+                "q22": "22. Если не получается",
+                "q23": "23. Где он теряет себя",
+                "q24": "24. Выберите похожее описание или несколько",
+                "q25": "25. Что он больше всего защищает",
+                "q26": "26. Его главный страх",
+                "q27": "27. Роль, которую он ищет",
+                "q27_dream": "   - О чем мечтает",
+                "q27_mystic": "   - Отношение к мистике",
+                "q28": "28. От людей ему нужно",
+                "q29": "29. Как он теряет интерес",
+                "q30": "30. Какие жесты?",
+                "q31": "31. Лоб",
+                "q32": "32. Межбровье",
+                "q33": "33. Глаза",
+                "q34": "34. Носогубные",
+                "q35": "35. Асимметрия (морщины с одной стороны)",
+                "q36": "36. Дополнительные комментарии",
+                "q37": "37. Ситуация, которая запомнилась"
+            };
+
+            const form = document.getElementById("scanForm");
+            const data = new FormData(form);
+            const grouped = {};
+            
+            // Группируем данные
+            for (let [key, value] of data.entries()) {
+                if (!grouped[key]) grouped[key] = [];
+                if (value.trim() !== "") {
+                    grouped[key].push(value);
+                }
+            }
+
+            // Создаем текст с результатами
+            let text = "🧠 ПСИХОАНАЛИТИЧЕСКИЙ СКАН - РЕЗУЛЬТАТЫ\n";
+            text += "=".repeat(50) + "\n\n";
+            text += "Дата: " + new Date().toLocaleString() + "\n\n";
+
+            // Добавляем каждый вопрос с ответами
+            for (let key in questions) {
+                if (grouped[key] && grouped[key].length > 0) {
+                    text += questions[key] + ":\n";
+                    grouped[key].forEach(v => {
+                        if (v.trim() !== "") {
+                            text += "  • " + v + "\n";
+                        }
+                    });
+                    
+                    // Добавляем комментарий, если есть
+                    if (grouped[key + "_comment"] && grouped[key + "_comment"].length > 0) {
+                        text += "  Комментарий: " + grouped[key + "_comment"].join("; ") + "\n";
+                    }
+                    text += "\n";
+                }
+            }
+
+            // Скачиваем файл
+            const blob = new Blob([text], { type: "text/plain;charset=utf-8" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            const timestamp = new Date().toISOString().slice(0, 19).replace(/[:]/g, '-');
+            a.download = `psycho_scan_results_${timestamp}.txt`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            
+            alert("Результаты сохранены в файл!");
+        }
+    </script>
+
+</body>
+</html>
